@@ -24,10 +24,10 @@ python3 -m http.server 4000
 ## Conventions
 
 - HTML files are **minified** (single-line). Do not reformat.
-- Commit messages use Conventional Commits (`feat:`, `fix:`, `chore:`).
+- Commit subjects are `type(scope): message`, with the message lowercase and in simple past tense, no trailing period (e.g. `chore(bump): bumped version to 1.5.2`).
 - Branch names: `feat/description`, `fix/description`, `chore/description`.
 - PRs target `main`.
-- Releases: create a `bump/x.x.x` branch, compile the fragments pending under `.changes/unreleased/` into a version section with `chlog batch auto && chlog merge` (`CHANGELOG.md` is generated — never edit it by hand), merge to `main`. The `release.yaml` workflow creates the Git tag automatically.
+- Releases: create a `chore/bump-x.x.x` branch, compile the fragments pending under `.changes/unreleased/` into a version section with `chlog batch auto && chlog merge` (`CHANGELOG.md` is generated — never edit it by hand), merge to `main`. The `release.yaml` workflow creates the Git tag automatically.
 
 <!-- chlog:start -->
 ## Changelog (chlog) — MANDATORY
