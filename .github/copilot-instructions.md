@@ -90,13 +90,13 @@ Post images and assets go under `files/security/ctf/htb/m.<machine-name>/`.
 
 The site is deployed automatically to GitHub Pages from the `main` branch. No separate build workflow is required — GitHub Pages natively serves the static HTML files committed to the repository.
 
-A `release.yaml` workflow runs on pushes to `main` and delegates to the reusable `rios0rios0/pipelines` release workflow to create Git tags. See `CHANGELOG.md` for the release process: create a `bump/x.x.x` branch, compile the fragments pending under `.changes/unreleased/` into a version section with `chlog batch auto && chlog merge` — `CHANGELOG.md` is generated, never edited by hand — merge to `main`, and a tag is created automatically.
+A `release.yaml` workflow runs on pushes to `main` and delegates to the reusable `rios0rios0/pipelines` release workflow to create Git tags. The release process: create a `chore/bump-x.x.x` branch, compile the fragments pending under `.changes/unreleased/` into a version section with `chlog batch auto && chlog merge` — `CHANGELOG.md` is generated, never edited by hand — merge to `main`, and a tag is created automatically.
 
 ## Coding Conventions
 
 - HTML files in the compiled output are **minified** (single-line). Do not reformat them.
 - Post images and assets are stored under `files/security/ctf/htb/m.<machine-name>/`.
-- Follow the [commit conventions](https://github.com/rios0rios0/guide/wiki/Git-Flow) from the organization guide (Conventional Commits format, e.g., `feat:`, `fix:`, `chore:`).
+- Follow the [commit conventions](https://github.com/rios0rios0/guide/wiki/Git-Flow) from the organization guide: `type(scope): message`, lowercase, simple past tense, no trailing period (e.g., `chore(bump): bumped version to 1.5.2`).
 - Branch names follow the pattern `feat/description`, `fix/description`, `chore/description`.
 - All pull requests should target the `main` branch.
 
