@@ -22,6 +22,16 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-09
+
+### Added
+
+- added `.gitignore` with the shared ignore rules of `rios0rios0/pipelines`
+
+### Changed
+
+- corrected the commit-subject format to `type(scope): message` in simple past tense and the release branch name to `chore/bump-x.x.x` in `AGENTS.md` and `.github/copilot-instructions.md`, matching the repository history
+
 ## [1.5.2] - 2026-11-04
 
 ### Changed
