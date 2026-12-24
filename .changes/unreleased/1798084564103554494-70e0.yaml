@@ -1,0 +1,3 @@
+kind: 'Security'
+body: 'removed the service worker route in `sw.js` that kept and replayed files from `cdn.staticfile.org`: no page uses that CDN, Sansec tied it in 2024 to the actor behind the `polyfill.io` attack, and the pattern also matched other hosts, such as `cdn.staticfile.org.example.com`'
+time: '2026-12-24T03:56:04.103407596Z'

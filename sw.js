@@ -31,9 +31,3 @@ workbox.routing.registerRoute(
 	workbox.strategies.cacheFirst()
 );
 
-// third party files
-workbox.routing.registerRoute(
-	/^https?:\/\/cdn.staticfile.org/,
-	workbox.strategies.staleWhileRevalidate()
-);
-
