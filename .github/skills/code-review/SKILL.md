@@ -115,7 +115,7 @@ See [Git Flow](https://github.com/rios0rios0/guide/wiki/Git-Flow) and [Merge Gui
 
 - Branch names are `feat/`, `fix/`, `refactor/`, `chore/`, `test/`, or `docs/` followed by a
   ticket ID or a short slug — `feat/TICKET-000`, `fix/input-mask`.
-- Commit subjects are `type(SCOPE): message`: simple past tense (`added`, `fixed`, `changed`,
+- Commit subjects are `type(scope): message`: simple past tense (`added`, `fixed`, `changed`,
   `removed`), lowercase first word, no trailing period, code identifiers in backticks.
 - Branches are synchronised with `git rebase`, never `git merge`. A merge commit from the
   default branch inside a feature branch is a finding.
@@ -171,7 +171,7 @@ A review that raises noise gets ignored. Do not report these:
 - [ ] Changelog entry present for every behavioural change
 - [ ] `README.md` updated if usage, setup, or architecture changed
 - [ ] `.github/copilot-instructions.md` and `AGENTS.md` updated if the workflow, commands, or structure changed
-- [ ] Commit messages follow `type(SCOPE): message` in simple past tense
+- [ ] Commit messages follow `type(scope): message` in simple past tense
 - [ ] Breaking changes flagged in the commit footer, the changelog, and the PR description
 
 ### Verdict: APPROVE / REQUEST CHANGES
