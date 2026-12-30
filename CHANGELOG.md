@@ -22,6 +22,12 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-30
+
+### Security
+
+- removed the service worker route in `sw.js` that kept and replayed files from `cdn.staticfile.org`: no page uses that CDN, Sansec tied it in 2024 to the actor behind the `polyfill.io` attack, and the pattern also matched other hosts, such as `cdn.staticfile.org.example.com`
+
 ## [1.7.0] - 2026-12-23
 
 ### Added
