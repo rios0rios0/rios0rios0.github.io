@@ -25,7 +25,7 @@ rios0rios0.github.io/
 │   ├── sec-ctf-htb-m-blunder/
 │   ├── sec-ctf-htb-m-cache/
 │   └── sec-ctf-htb-m-traceback/
-├── tabs/                     # Navigation tab pages (about, archives, categories, tags, timeline)
+├── tabs/                     # Navigation tab pages (about, about-me, archives, categories, tags, timeline)
 ├── tags/                     # Tag index pages (active, ctf, htb, machine, retired, sec)
 ├── timeline/                 # Timeline archive page
 ├── 404.html                  # Custom 404 error page
